@@ -2,7 +2,8 @@
 
 **Hello Buddies**는 다마고치(Tamagotchi) 스타일의 웹 애플리케이션으로,<br>
 사용자가 가상의 캐릭터를 키우고 관리하는 게임입니다<br>
-이 프로젝트는 Spring Boot를 사용하여 개발되었으며, MySQL 데이터베이스와 Thymeleaf를 통해 동적인 웹 페이지를 제공합니다.
+이 프로젝트는 Spring Boot를 사용하여 개발되었으며,<br>
+MySQL 데이터베이스와 Thymeleaf를 통해 동적인 웹 페이지를 제공합니다.
 
 ## 프로젝트 소개
 
